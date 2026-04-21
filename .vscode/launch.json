@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "up-tugas-flutter",
+            "cwd": "up-tugas-flutter",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "up-tugas-flutter (profile mode)",
+            "cwd": "up-tugas-flutter",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "up-tugas-flutter (release mode)",
+            "cwd": "up-tugas-flutter",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
